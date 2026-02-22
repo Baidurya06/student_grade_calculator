@@ -1,0 +1,15 @@
+Test Case 1:
+Input: 95
+Output: Grade A
+
+Test Case 2:
+Input: 82
+Output: Grade B
+
+Test Case 3:
+Input: 150
+Output: Invalid marks
+
+Test Case 4:
+Input: abc
+Output: Invalid input
